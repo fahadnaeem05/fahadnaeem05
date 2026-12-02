@@ -1,10 +1,9 @@
-<!-- Top Banner with Neon Pink to Dark Blue Gradient -->
+<!-- Top Banner -->
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff007f,100:1a1b26&height=200&section=header&text=Hi,%20I'm%20Fahad%20Naeem%20Khan&fontSize=50&fontColor=ff007f&animation=fadeIn&fontAlignY=35" width="100%" />
 </div>
 
 <div align="center">
-  <!-- Typing SVG with Neon Pink Text -->
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF007F&center=true&vCenter=true&width=600&lines=Backend+Developer;SRE+Enthusiast;API+Designer;Problem+Solver" alt="Typing SVG" />
 </div>
 
@@ -36,7 +35,6 @@ I’m a problem solver who enjoys learning new technologies, tackling challengin
 ### 🛠️ Technology Stack
 
 <div align="center">
-  <!-- Skill Icons kept dark to match the theme -->
   <img src="https://skillicons.dev/icons?i=python,js,ts,nodejs,express,go,java,html,css,postgres,mysql,mongodb,redis,aws,docker,kubernetes,linux,nginx,git,github,prometheus,grafana&theme=dark" />
 </div>
 
@@ -45,15 +43,16 @@ I’m a problem solver who enjoys learning new technologies, tackling challengin
 ### 📊 GitHub Statistics
 
 <div align="center">
-  <!-- GitHub Stats Card - Tokyo Night Theme + Custom Pink Title -->
-  <img src="https://github-readme-stats.vercel.app/api?username=fahadnaeem05&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=1a1b26&title_color=ff007f&icon_color=ff007f" alt="Fahad's GitHub Stats" height="180" />
+  <!-- Using a more reliable alternative for Stats and Languages -->
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=fahadnaeem05&theme=tokyonight" width="100%" alt="Profile Details" />
   
-  <!-- Top Languages Card - Tokyo Night Theme + Custom Pink Title -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fahadnaeem05&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=1a1b26&title_color=ff007f" alt="Top Languages" height="180" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=fahadnaeem05&theme=tokyonight" width="45%" alt="Top Languages by Repo" />
+  
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=fahadnaeem05&theme=tokyonight" width="45%" alt="Top Languages by Commit" />
 </div>
 
 <div align="center">
-  <!-- Streak Stats - Tokyo Night Theme + Pink Ring -->
+  <!-- Streak Stats -->
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=fahadnaeem05&theme=tokyonight&hide_border=true&background=1a1b26&ring=ff007f&fire=ff007f&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ff007f&sideLabels=ff007f&dates=888888" alt="GitHub Streak" />
 </div>
 
@@ -62,17 +61,17 @@ I’m a problem solver who enjoys learning new technologies, tackling challengin
 ### 📫 Connect with Me
 
 <div align="center">
-  <!-- LinkedIn Badge (Neon Pink) -->
-  <a href="https://linkedin.com/in/fahad-naeem-khan-46a93a3bb" target="_blank">
+  <!-- LinkedIn -->
+  <a href="https://www.linkedin.com/in/fahad-naeem-khan-46a93a3bb/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-FF007F?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   
-  <!-- Gmail Badge (Neon Pink) -->
-  <a href="mailto:fkfadii05@gmail.com" target="_blank">
+  <!-- Gmail: This uses a direct link that forces a webmail client if no app is installed -->
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=fkfadii05@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Gmail-FF007F?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
   
-  <!-- GitHub Badge (Neon Pink) -->
+  <!-- GitHub -->
   <a href="https://github.com/fahadnaeem05" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-FF007F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
@@ -80,7 +79,6 @@ I’m a problem solver who enjoys learning new technologies, tackling challengin
 
 <br/>
 
-<!-- Footer Banner -->
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,100:ff007f&height=100&section=footer" width="100%" />
 </div>
