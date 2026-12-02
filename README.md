@@ -36,7 +36,7 @@
 
 <div align="center">
 
-### `TECHNOLOGIES & TOOLS`
+TECHNOLOGIES & TOOLS
 
 <img src="https://skillicons.dev/icons?i=python,go,nodejs,js,ts,postgres,mongodb,redis,docker,kubernetes,linux,aws,git,github,vscode&theme=dark&perline=8" />
 
@@ -46,7 +46,7 @@
 
 <div align="center">
 
-### `FIND ME AROUND THE WEB`
+FIND ME AROUND THE WEB
 
 <a href="https://github.com/fahadnaeem05"><img src="https://img.shields.io/badge/GitHub-1A1B27?style=flat-square&logo=github&logoColor=C0CAF5" /></a>
 <a href="https://www.linkedin.com/in/fahad-naeem-khan-46a93a3bb"><img src="https://img.shields.io/badge/LinkedIn-1A1B27?style=flat-square&logo=linkedin&logoColor=7AA2F7" /></a>
@@ -58,7 +58,7 @@
 
 <div align="center">
 
-### `CONTRIBUTION ACTIVITY`
+CONTRIBUTION ACTIVITY
 
 <img src="https://raw.githubusercontent.com/fahadnaeem05/fahadnaeem05/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation" />
 
@@ -74,7 +74,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24283B,100:1A1B27&height=100&section=footer" width="100%" />
 
-**`Build. Learn. Automate. Repeat.`**
+Build. Learn. Automate. Repeat.
 
 <sub>Designed with 💜 and the Tokyo Night palette</sub>
 
