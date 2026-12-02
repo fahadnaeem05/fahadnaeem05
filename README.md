@@ -1,222 +1,178 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:312E81,100:06B6D4&height=220&section=header&text=FAHAD%20NAEEM%20KHAN&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=BACKEND%20ENGINEER%20%7C%20ASPIRING%20SRE&descSize=16&descAlignY=58&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:1A1B27,45:24283B,75:414868,100:7AA2F7&text=FAHAD%20NAEEM%20KHAN&fontColor=C0CAF5&fontSize=42&fontAlignY=42&desc=BACKEND%20DEVELOPER%20%7C%20ASPIRING%20SRE&descSize=15&descAlignY=62&animation=fadeIn" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=650&lines=Building+Scalable+Backend+Systems;Exploring+Cloud+Native+Technologies;Learning+DevOps+%26+Site+Reliability+Engineering;Automating+Infrastructure;Turning+Ideas+Into+Reliable+Software" />
+<br/>
 
-<img src="https://komarev.com/ghpvc/?username=fahadnaeem05&style=for-the-badge&color=0891b2&label=PROFILE+VIEWS" /> <img src="https://img.shields.io/github/followers/fahadnaeem05?style=for-the-badge&color=6366f1&label=FOLLOWERS" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=7DCFFF&center=true&vCenter=true&width=650&lines=Building+systems+that+scale.;Designing+reliable+backend+architectures.;Exploring+Cloud+%26+Distributed+Systems.;Automating+everything+possible.;Learning.+Building.+Improving." />
 
-Backend Developer • Cloud Enthusiast • Future SRE
+<br/><br/>
+
+<a href="https://github.com/fahadnaeem05">
+<img src="https://img.shields.io/badge/GitHub-1A1B27?style=for-the-badge&logo=github&logoColor=C0CAF5" />
+</a>
+<a href="https://www.linkedin.com/in/fahad-naeem-khan-46a93a3bb">
+<img src="https://img.shields.io/badge/LinkedIn-1A1B27?style=for-the-badge&logo=linkedin&logoColor=7AA2F7" />
+</a>
+<a href="mailto:fkfadii05@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-1A1B27?style=for-the-badge&logo=gmail&logoColor=F7768E" />
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=fahadnaeem05&style=flat-square&color=7AA2F7&label=PROFILE+VIEWS" />
+<img src="https://img.shields.io/github/followers/fahadnaeem05?style=flat-square&color=BB9AF7&label=FOLLOWERS" />
+
+<br/>
 
 Build it. Scale it. Automate it. Make it reliable.
 
 </div>
 
-🚀 About Me
+<h2 align="center">🌌 &nbsp; WHO AM I?</h2>
 
-Hey! I'm Fahad Naeem Khan, a developer passionate about backend engineering, distributed systems, cloud infrastructure, and automation.
+name: Fahad Naeem Khan
+role: Backend Developer
+aspiration: Site Reliability Engineer
 
-I enjoy understanding how systems work behind the scenes — from API architecture and databases to deployment, monitoring, and infrastructure reliability.
+currently_exploring:
+  - Backend Architecture
+  - Distributed Systems
+  - Cloud Infrastructure
+  - DevOps & Automation
+  - System Design
 
-My ambition is to become an engineer who doesn't just build software, but also understands how to deploy, scale, monitor, and maintain it in production.
+engineering_mindset: "Reliability is a feature."
 
-🔭 Focusing on Backend Engineering
+I'm passionate about the engineering behind reliable software — from designing backend services and databases to deploying, monitoring, and scaling systems.
 
-🌱 Exploring Cloud Computing, DevOps & SRE
+My goal is to grow into an engineer who understands both sides of production: building applications and keeping them reliable.
 
-⚙️ Learning System Design & Distributed Systems
-
-🐳 Exploring Containerization & Orchestration
-
-📈 Interested in Monitoring & Observability
-
-🎯 Building scalable and production-ready systems
-
-👨‍💻 Developer Identity
-
-class FahadNaeemKhan:
-    role = "Backend Developer"
-    goal = "Site Reliability Engineer"
-
-    interests = [
-        "Backend Engineering",
-        "Distributed Systems",
-        "Cloud Computing",
-        "DevOps & Automation",
-        "System Design",
-        "Observability"
-    ]
-
-    mindset = "Always Learning"
-
-    def say_hello(self):
-        return "Building systems that scale and stay reliable."
-
-
-me = FahadNaeemKhan()
-print(me.say_hello())
-
-⚡ Engineering Focus
+<h2 align="center">⚡ &nbsp; ENGINEERING INTERESTS</h2>
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" align="center">
 
-⚙️ Backend Engineering
+<img src="https://img.shields.io/badge/01-7AA2F7?style=flat-square" />
 
-REST API Development
+Backend Engineering
 
-Database Design
-
-System Architecture
-
-Microservices
-
-Performance Optimization
+API design · Databases · Microservices · Performance · System Architecture
 
 </td>
-<td width="50%">
+<td width="50%" align="center">
 
-☁️ Cloud & SRE
+<img src="https://img.shields.io/badge/02-BB9AF7?style=flat-square" />
 
-Linux & Networking
+Cloud & Infrastructure
 
-Docker & Kubernetes
+Linux · Containers · Cloud Platforms · Infrastructure as Code
 
-CI/CD Pipelines
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
 
-Infrastructure as Code
+<img src="https://img.shields.io/badge/03-7DCFFF?style=flat-square" />
 
-Monitoring & Observability
+DevOps & Automation
+
+CI/CD · Docker · Kubernetes · Deployment Automation
+
+</td>
+<td width="50%" align="center">
+
+<img src="https://img.shields.io/badge/04-9ECE6A?style=flat-square" />
+
+Site Reliability Engineering
+
+Monitoring · Observability · Logging · Scalability · Reliability
 
 </td>
 </tr>
 </table>
 
-🛠️ Tech Stack & Tools
-
-Programming Languages
+<h2 align="center">🧰 &nbsp; TECH STACK</h2>
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,go,js,ts,java,cpp,cs,php,rust,bash&perline=10" />
+<sub>Technologies I'm using, exploring, or actively learning</sub>
 </p>
 
-Backend & Frameworks
+▸ Languages
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi,django,spring,dotnet&perline=10" />
+<img src="https://skillicons.dev/icons?i=python,go,js,ts,java,cpp,bash&theme=dark" />
 </p>
 
-Databases & Caching
+▸ Backend & Frameworks
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&perline=10" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi,django,spring&theme=dark" />
 </p>
 
-Cloud, DevOps & Infrastructure
+▸ Databases & Caching
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,aws,terraform,ansible,nginx,prometheus,grafana,githubactions&perline=10" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&theme=dark" />
 </p>
 
-Development Tools
+▸ Cloud, DevOps & Infrastructure
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vim&perline=10" />
+<img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,aws,terraform,ansible,nginx,prometheus,grafana,githubactions&theme=dark" />
 </p>
 
-📂 Featured Projects
+▸ Tools
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vim&theme=dark" />
+</p>
+
+<h2 align="center">📊 &nbsp; GITHUB STATISTICS</h2>
+
+<p align="center">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=fahadnaeem05&show_icons=true&hide_border=true&bg_color=1A1B27&title_color=BB9AF7&text_color=C0CAF5&icon_color=7AA2F7&rank_icon=github" />
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=fahadnaeem05&theme=tokyonight&hide_border=true&background=1A1B27&ring=BB9AF7&fire=F7768E&currStreakLabel=7DCFFF" />
+</p>
+
+<p align="center">
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fahadnaeem05&layout=compact&hide_border=true&bg_color=1A1B27&title_color=BB9AF7&text_color=C0CAF5" />
+</p>
+
+<h2 align="center">🏆 &nbsp; ACHIEVEMENTS</h2>
+
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=fahadnaeem05&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=6" width="100%" />
+</p>
+
+<h2 align="center">📈 &nbsp; CONTRIBUTION GRAPH</h2>
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=fahadnaeem05&bg_color=1A1B27&color=C0CAF5&line=7AA2F7&point=BB9AF7&area=true&area_color=24283B&hide_border=true" width="100%" />
+</p>
+
+<h2 align="center">🗺️ &nbsp; MY ENGINEERING ROADMAP</h2>
+
+BACKEND ENGINEERING    █████████░░  In Progress
+SYSTEM DESIGN          ██████░░░░░  Learning
+LINUX & NETWORKING     ██████░░░░░  Learning
+DOCKER & KUBERNETES    ████░░░░░░░  Exploring
+CLOUD INFRASTRUCTURE   ███░░░░░░░░  Exploring
+CI/CD & AUTOMATION     ████░░░░░░░  Exploring
+MONITORING & SRE       ███░░░░░░░░  Exploring
+DISTRIBUTED SYSTEMS    ██░░░░░░░░░  Exploring
+
+<h2 align="center">🤝 &nbsp; CONNECT WITH ME</h2>
+
+<p align="center"> <a href="https://github.com/fahadnaeem05"> <img src="https://img.shields.io/badge/GitHub-1A1B27?style=for-the-badge&logo=github&logoColor=C0CAF5" /> </a> <a href="https://www.linkedin.com/in/fahad-naeem-khan-46a93a3bb"> <img src="https://img.shields.io/badge/LinkedIn-1A1B27?style=for-the-badge&logo=linkedin&logoColor=7AA2F7" /> </a> <a href="mailto:fkfadii05@gmail.com"> <img src="https://img.shields.io/badge/Email-1A1B27?style=for-the-badge&logo=gmail&logoColor=F7768E" /> </a> </p>
+
+<p align="center"> <i>Always curious. Always building. Always improving.</i> </p>
 
 <div align="center">
 
-<a href="https://github.com/fahadnaeem05?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20MY%20REPOSITORIES-View%20All-6366f1?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+while (alive) { learn(); build(); improve(); }
 
-</div>
-
-Check out my repositories for backend development, programming experiments, automation, and engineering projects.
-
-📊 GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=fahadnaeem05&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=fahadnaeem05&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fahadnaeem05&layout=donut&theme=tokyonight&hide_border=true" />
-
-</div>
-
-🏆 GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=fahadnaeem05&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" />
-
-</div>
-
-📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=fahadnaeem05&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-
-</div>
-
-🎯 Engineering Roadmap
-
-Start building my GitHub developer presence
-
-Master Backend Engineering
-
-Build production-ready APIs
-
-Strengthen Linux & Networking fundamentals
-
-Master Docker & Kubernetes
-
-Explore AWS & Cloud Infrastructure
-
-Build CI/CD pipelines
-
-Implement Prometheus & Grafana monitoring
-
-Deep dive into Distributed Systems
-
-Grow into a Site Reliability Engineer
-
-🌐 Let's Connect
-
-<div align="center">
-
-<a href="https://github.com/fahadnaeem05">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://www.linkedin.com/in/fahad-naeem-khan-46a93a3bb">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="mailto:fkfadii05@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<br/><br/>
-
-Open to learning, collaboration, and interesting engineering projects.
-
-</div>
-
-<div align="center">
-
-while(alive) { learn(); build(); improve(); }
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:312E81,100:09090B&height=120&section=footer" width="100%" />
-
-Thanks for visiting my profile!
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7AA2F7,50:414868,100:1A1B27&height=130&section=footer" width="100%" />
 
 </div>
