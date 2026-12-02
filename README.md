@@ -1,6 +1,13 @@
-# Hi 👋, I'm Fahad Naeem Khan
+<!-- Top Banner -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24283b,100:1a1b26&height=200&section=header&text=Hi,%20I'm%20Fahad%20Naeem%20Khan&fontSize=50&fontColor=7aa2f7&animation=fadeIn&fontAlignY=35" width="100%" />
+</div>
 
-### Backend Developer | SRE Enthusiast
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Backend+Developer;SRE+Enthusiast;API+Designer;Problem+Solver" alt="Typing SVG" />
+</div>
+
+### 👨‍💻 About Me
 
 I’m a Backend Developer with a strong interest in building reliable, scalable, and high-performance backend systems, with a growing focus on Site Reliability Engineering (SRE). I enjoy designing RESTful APIs, developing server-side applications, working with databases, and building efficient systems that deliver seamless user experiences.
 
@@ -25,53 +32,55 @@ I’m a problem solver who enjoys learning new technologies, tackling challengin
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### 🛠️ Technology Stack
 
-**Languages & Frameworks**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,nodejs,express,go,java,html,css" />
-</p>
-
-**Databases & Cloud**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,aws,docker,kubernetes,linux,nginx,git,github" />
-</p>
-
-**Monitoring & Observability (Learning & Exploring)**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=prometheus,grafana" />
-</p>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,ts,nodejs,express,go,java,html,css,postgres,mysql,mongodb,redis,aws,docker,kubernetes,linux,nginx,git,github,prometheus,grafana&theme=dark" />
+</div>
 
 ---
 
-### 📊 GitHub Stats
+### 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=fahadnaeem05&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="Fahad's GitHub Stats" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fahadnaeem05&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Top Languages" height="180" />
-</p>
+<div align="center">
+  <!-- GitHub Stats Card -->
+  <img src="https://github-readme-stats.vercel.app/api?username=fahadnaeem05&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=1a1b26" alt="Fahad's GitHub Stats" height="180" />
+  
+  <!-- Top Languages Card -->
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fahadnaeem05&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=1a1b26" alt="Top Languages" height="180" />
+</div>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=fahadnaeem05&theme=radical&hide_border=true" alt="GitHub Streak" />
-</p>
+<div align="center">
+  <!-- Streak Stats -->
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=fahadnaeem05&theme=tokyonight&hide_border=true&background=1a1b26" alt="GitHub Streak" />
+</div>
 
 ---
 
 ### 📫 Connect with Me
 
-<p align="left">
-  <a href="https://linkedin.com/in/fahad-naeem-khan-46a93a3bb" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
+<div align="center">
+  <!-- LinkedIn -->
+  <a href="https://linkedin.com/in/fahad-naeem-khan-46a93a3bb" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:fkfadii05@gmail.com" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/gmail.svg" alt="Gmail" height="30" width="40" />
+  
+  <!-- Gmail -->
+  <a href="mailto:fkfadii05@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
-  <a href="https://github.com/fahadnaeem05" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="GitHub" height="30" width="40" />
+  
+  <!-- GitHub -->
+  <a href="https://github.com/fahadnaeem05" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-</p>
+</div>
 
----
+<br/>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24283b,100:1a1b26&height=100&section=footer" width="100%" />
+</div>
 
 <p align="center">
   <i>I’m always open to learning, collaborating, and connecting with developers, SREs, DevOps engineers, and technology professionals. Let’s build reliable, scalable, and meaningful systems together.</i>
