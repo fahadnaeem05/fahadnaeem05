@@ -1,10 +1,11 @@
-<!-- Top Banner -->
+<!-- Top Banner with Neon Pink to Dark Blue Gradient -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24283b,100:1a1b26&height=200&section=header&text=Hi,%20I'm%20Fahad%20Naeem%20Khan&fontSize=50&fontColor=7aa2f7&animation=fadeIn&fontAlignY=35" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff007f,100:1a1b26&height=200&section=header&text=Hi,%20I'm%20Fahad%20Naeem%20Khan&fontSize=50&fontColor=ff007f&animation=fadeIn&fontAlignY=35" width="100%" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Backend+Developer;SRE+Enthusiast;API+Designer;Problem+Solver" alt="Typing SVG" />
+  <!-- Typing SVG with Neon Pink Text -->
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF007F&center=true&vCenter=true&width=600&lines=Backend+Developer;SRE+Enthusiast;API+Designer;Problem+Solver" alt="Typing SVG" />
 </div>
 
 ### 👨‍💻 About Me
@@ -35,6 +36,7 @@ I’m a problem solver who enjoys learning new technologies, tackling challengin
 ### 🛠️ Technology Stack
 
 <div align="center">
+  <!-- Skill Icons kept dark to match the theme -->
   <img src="https://skillicons.dev/icons?i=python,js,ts,nodejs,express,go,java,html,css,postgres,mysql,mongodb,redis,aws,docker,kubernetes,linux,nginx,git,github,prometheus,grafana&theme=dark" />
 </div>
 
@@ -43,16 +45,16 @@ I’m a problem solver who enjoys learning new technologies, tackling challengin
 ### 📊 GitHub Statistics
 
 <div align="center">
-  <!-- GitHub Stats Card -->
-  <img src="https://github-readme-stats.vercel.app/api?username=fahadnaeem05&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=1a1b26" alt="Fahad's GitHub Stats" height="180" />
+  <!-- GitHub Stats Card - Tokyo Night Theme + Custom Pink Title -->
+  <img src="https://github-readme-stats.vercel.app/api?username=fahadnaeem05&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=1a1b26&title_color=ff007f&icon_color=ff007f" alt="Fahad's GitHub Stats" height="180" />
   
-  <!-- Top Languages Card -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fahadnaeem05&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=1a1b26" alt="Top Languages" height="180" />
+  <!-- Top Languages Card - Tokyo Night Theme + Custom Pink Title -->
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fahadnaeem05&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=1a1b26&title_color=ff007f" alt="Top Languages" height="180" />
 </div>
 
 <div align="center">
-  <!-- Streak Stats -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=fahadnaeem05&theme=tokyonight&hide_border=true&background=1a1b26" alt="GitHub Streak" />
+  <!-- Streak Stats - Tokyo Night Theme + Pink Ring -->
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=fahadnaeem05&theme=tokyonight&hide_border=true&background=1a1b26&ring=ff007f&fire=ff007f&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ff007f&sideLabels=ff007f&dates=888888" alt="GitHub Streak" />
 </div>
 
 ---
@@ -60,26 +62,27 @@ I’m a problem solver who enjoys learning new technologies, tackling challengin
 ### 📫 Connect with Me
 
 <div align="center">
-  <!-- LinkedIn -->
+  <!-- LinkedIn Badge (Neon Pink) -->
   <a href="https://linkedin.com/in/fahad-naeem-khan-46a93a3bb" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-FF007F?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   
-  <!-- Gmail -->
+  <!-- Gmail Badge (Neon Pink) -->
   <a href="mailto:fkfadii05@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    <img src="https://img.shields.io/badge/Gmail-FF007F?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
   
-  <!-- GitHub -->
+  <!-- GitHub Badge (Neon Pink) -->
   <a href="https://github.com/fahadnaeem05" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-FF007F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </div>
 
 <br/>
 
+<!-- Footer Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24283b,100:1a1b26&height=100&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,100:ff007f&height=100&section=footer" width="100%" />
 </div>
 
 <p align="center">
